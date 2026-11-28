@@ -100,6 +100,18 @@ function formatTotal(value) {
   return String(value).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
 }
 
+// 柱上的數字擠在柱距裡，千以上縮成 1.2k／12k／1.2M，下載量變大也放得下，不會整排被收掉。
+function formatCompact(value) {
+  const units = [[1e6, 'M'], [1e3, 'k']];
+  for (const [size, suffix] of units) {
+    if (value < size) continue;
+    const scaled = value / size;
+    const text = scaled < 10 ? (Math.floor(scaled * 10) / 10).toFixed(1).replace(/\.0$/, '') : String(Math.floor(scaled));
+    return text + suffix;
+  }
+  return String(value);
+}
+
 const FULLWIDTH = /[\u2e80-\u9fff\uf900-\ufaff\uff00-\uff60\uffe0-\uffe6\u3000-\u303f]/;
 
 /**
@@ -236,7 +248,7 @@ export function renderHistorySvg(newestFirst, {
 
   // 柱距塞不下整排數字就只標最新一根，硬標會疊字。
   const widestValue = Math.max(...rows.map(
-    (row) => (row.delta == null ? 0 : approxTextWidth(formatTotal(row.delta), BAR_VALUE_SIZE)),
+    (row) => (row.delta == null ? 0 : approxTextWidth(formatCompact(row.delta), BAR_VALUE_SIZE)),
   ));
   const labelEveryBar = slot >= widestValue + 8;
 
@@ -250,7 +262,7 @@ export function renderHistorySvg(newestFirst, {
     const bar = height === 0 ? '' : `<path d="${barPath(left, barWidth, height)}" class="${last ? 'bar bar-latest' : 'bar'}"/>`;
     if (!labelEveryBar && !last) return bar;
     const cls = last ? 'bar-value bar-value-latest' : 'bar-value';
-    return `${bar}<text x="${(left + barWidth / 2).toFixed(1)}" y="${(BAR_BASELINE - height - BAR_VALUE_GAP).toFixed(1)}" text-anchor="middle" class="${cls}">${formatTotal(row.delta)}</text>`;
+    return `${bar}<text x="${(left + barWidth / 2).toFixed(1)}" y="${(BAR_BASELINE - height - BAR_VALUE_GAP).toFixed(1)}" text-anchor="middle" class="${cls}">${formatCompact(row.delta)}</text>`;
   }).join('');
 
   const line = rows.map((row, index) => `${index === 0 ? 'M' : 'L'} ${x(index).toFixed(1)} ${y(row.total).toFixed(1)}`).join(' ');
