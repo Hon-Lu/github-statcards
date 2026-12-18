@@ -1,11 +1,11 @@
 {
   "id": "overtranslate-downloads",
   "repo": "Hon-Lu/OverTranslate",
-  "total": 39540,
+  "total": 39789,
   "perAsset": {
-    "OverTranslate-win-Portable.zip": 11304,
-    "OverTranslate-win-Setup.exe": 28236
+    "OverTranslate-win-Portable.zip": 11380,
+    "OverTranslate-win-Setup.exe": 28409
   },
   "releaseCount": 65,
-  "updatedAt": "2026-12-17T22:47:56.995Z"
+  "updatedAt": "2026-12-18T09:33:07.232Z"
 }
