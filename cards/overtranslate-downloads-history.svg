@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" lang="en" aria-label="OverTranslate: 39,789 total downloads, +544 in the latest day, +8175 over the last 14 days.">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" lang="en" aria-label="OverTranslate: 40,046 total downloads, +257 in the latest day, +7809 over the last 14 days.">
   <title>OverTranslate downloads</title>
-  <desc>OverTranslate: 39,789 total downloads, +544 in the latest day, +8175 over the last 14 days.</desc>
+  <desc>OverTranslate: 40,046 total downloads, +257 in the latest day, +7809 over the last 14 days.</desc>
   <defs>
     <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="var(--card-from)"/>
@@ -198,13 +198,13 @@
 </svg>
   <text x="74" y="46" class="name">OverTranslate</text>
 
-  <text x="28" y="128" class="total">39,789</text>
+  <text x="28" y="128" class="total">40,046</text>
   <g transform="translate(28.0 142.7) scale(0.7188)" class="dl-icon"><path d="M8 2.1V10"/><path d="M4.5 6.7 8 10.2 11.5 6.7"/><path d="M3 13.7h10"/></g>
   <text x="46.5" y="152" class="total-label">TOTAL DOWNLOADS</text>
 
-  <line x1="28" y1="171" x2="232" y2="171" class="grid"/><text x="28" y="188" class="stat-label">Latest day</text><text x="232" y="188" text-anchor="end" class="stat-value accent">+544</text>
-  <line x1="28" y1="197" x2="232" y2="197" class="grid"/><text x="28" y="214" class="stat-label">Last 14 days</text><text x="232" y="214" text-anchor="end" class="stat-value">+8,175</text>
-  <line x1="28" y1="223" x2="232" y2="223" class="grid"/><text x="28" y="240" class="stat-label">Average / day</text><text x="232" y="240" text-anchor="end" class="stat-value">+584</text>
+  <line x1="28" y1="171" x2="232" y2="171" class="grid"/><text x="28" y="188" class="stat-label">Latest day</text><text x="232" y="188" text-anchor="end" class="stat-value accent">+257</text>
+  <line x1="28" y1="197" x2="232" y2="197" class="grid"/><text x="28" y="214" class="stat-label">Last 14 days</text><text x="232" y="214" text-anchor="end" class="stat-value">+7,809</text>
+  <line x1="28" y1="223" x2="232" y2="223" class="grid"/><text x="28" y="240" class="stat-label">Average / day</text><text x="232" y="240" text-anchor="end" class="stat-value">+558</text>
 
   <line x1="262" y1="26" x2="262" y2="274" stroke="url(#rule)" stroke-width="1"/>
 
@@ -213,30 +213,31 @@
   <rect x="666.0" y="37" width="8" height="9" rx="2" class="key-bar"/><text x="732" y="46" text-anchor="end" class="caption">New / day</text>
 
   <line x1="306" y1="196.0" x2="732" y2="196.0" class="grid"/><text x="296" y="199.5" text-anchor="end" class="axis">32,000</text>
-  <line x1="306" y1="166.5" x2="732" y2="166.5" class="grid"/><text x="296" y="170.0" text-anchor="end" class="axis">34,000</text>
-  <line x1="306" y1="137.0" x2="732" y2="137.0" class="grid"/><text x="296" y="140.5" text-anchor="end" class="axis">36,000</text>
-  <line x1="306" y1="107.5" x2="732" y2="107.5" class="grid"/><text x="296" y="111.0" text-anchor="end" class="axis">38,000</text>
-  <line x1="306" y1="78.0" x2="732" y2="78.0" class="grid"/><text x="296" y="81.5" text-anchor="end" class="axis">40,000</text>
-  <path d="M 306.0 192.5 L 338.8 181.7 L 371.5 171.8 L 404.3 166.2 L 437.1 158.7 L 469.8 148.0 L 502.6 139.4 L 535.4 129.6 L 568.2 120.6 L 600.9 112.1 L 633.7 101.6 L 666.5 95.8 L 699.2 89.1 L 732.0 81.1 L 732.0 196 L 306.0 196 Z" fill="url(#area)"/>
-  <path d="M 306.0 192.5 L 338.8 181.7 L 371.5 171.8 L 404.3 166.2 L 437.1 158.7 L 469.8 148.0 L 502.6 139.4 L 535.4 129.6 L 568.2 120.6 L 600.9 112.1 L 633.7 101.6 L 666.5 95.8 L 699.2 89.1 L 732.0 81.1" class="line"/>
-  <circle cx="732.0" cy="81.1" r="7" class="halo"/><circle cx="732.0" cy="81.1" r="5.4" class="ring"/><circle cx="732.0" cy="81.1" r="3.4" class="dot"/>
+  <line x1="306" y1="172.4" x2="732" y2="172.4" class="grid"/><text x="296" y="175.9" text-anchor="end" class="axis">34,000</text>
+  <line x1="306" y1="148.8" x2="732" y2="148.8" class="grid"/><text x="296" y="152.3" text-anchor="end" class="axis">36,000</text>
+  <line x1="306" y1="125.2" x2="732" y2="125.2" class="grid"/><text x="296" y="128.7" text-anchor="end" class="axis">38,000</text>
+  <line x1="306" y1="101.6" x2="732" y2="101.6" class="grid"/><text x="296" y="105.1" text-anchor="end" class="axis">40,000</text>
+  <line x1="306" y1="78.0" x2="732" y2="78.0" class="grid"/><text x="296" y="81.5" text-anchor="end" class="axis">42,000</text>
+  <path d="M 306.0 184.6 L 338.8 176.6 L 371.5 172.2 L 404.3 166.1 L 437.1 157.6 L 469.8 150.7 L 502.6 142.9 L 535.4 135.6 L 568.2 128.9 L 600.9 120.5 L 633.7 115.9 L 666.5 110.5 L 699.2 104.1 L 732.0 101.1 L 732.0 196 L 306.0 196 Z" fill="url(#area)"/>
+  <path d="M 306.0 184.6 L 338.8 176.6 L 371.5 172.2 L 404.3 166.1 L 437.1 157.6 L 469.8 150.7 L 502.6 142.9 L 535.4 135.6 L 568.2 128.9 L 600.9 120.5 L 633.7 115.9 L 666.5 110.5 L 699.2 104.1 L 732.0 101.1" class="line"/>
+  <circle cx="732.0" cy="101.1" r="7" class="halo"/><circle cx="732.0" cy="101.1" r="5.4" class="ring"/><circle cx="732.0" cy="101.1" r="3.4" class="dot"/>
 
   <line x1="306" y1="240" x2="732" y2="240" class="grid"/>
-  <path d="M 306.0 240 V 220.8 Q 306.0 217.8 309.0 217.8 H 316.8 Q 319.8 217.8 319.8 220.8 V 240 Z" class="bar"/><text x="312.9" y="213.8" text-anchor="middle" class="bar-value">623</text><path d="M 331.9 240 V 217.0 Q 331.9 214.0 334.9 214.0 H 342.7 Q 345.7 214.0 345.7 217.0 V 240 Z" class="bar"/><text x="338.8" y="210.0" text-anchor="middle" class="bar-value">730</text><path d="M 364.7 240 V 219.0 Q 364.7 216.0 367.7 216.0 H 375.4 Q 378.4 216.0 378.4 219.0 V 240 Z" class="bar"/><text x="371.5" y="212.0" text-anchor="middle" class="bar-value">674</text><path d="M 397.4 240 V 229.6 Q 397.4 226.6 400.4 226.6 H 408.2 Q 411.2 226.6 411.2 229.6 V 240 Z" class="bar"/><text x="404.3" y="222.6" text-anchor="middle" class="bar-value">377</text><path d="M 430.2 240 V 224.8 Q 430.2 221.8 433.2 221.8 H 441.0 Q 444.0 221.8 444.0 224.8 V 240 Z" class="bar"/><text x="437.1" y="217.8" text-anchor="middle" class="bar-value">512</text><path d="M 463.0 240 V 217.1 Q 463.0 214.1 466.0 214.1 H 473.7 Q 476.7 214.1 476.7 217.1 V 240 Z" class="bar"/><text x="469.8" y="210.1" text-anchor="middle" class="bar-value">726</text><path d="M 495.7 240 V 222.2 Q 495.7 219.2 498.7 219.2 H 506.5 Q 509.5 219.2 509.5 222.2 V 240 Z" class="bar"/><text x="502.6" y="215.2" text-anchor="middle" class="bar-value">583</text><path d="M 528.5 240 V 219.4 Q 528.5 216.4 531.5 216.4 H 539.3 Q 542.3 216.4 542.3 219.4 V 240 Z" class="bar"/><text x="535.4" y="212.4" text-anchor="middle" class="bar-value">664</text><path d="M 561.3 240 V 221.2 Q 561.3 218.2 564.3 218.2 H 572.0 Q 575.0 218.2 575.0 221.2 V 240 Z" class="bar"/><text x="568.2" y="214.2" text-anchor="middle" class="bar-value">612</text><path d="M 594.0 240 V 222.6 Q 594.0 219.6 597.0 219.6 H 604.8 Q 607.8 219.6 607.8 222.6 V 240 Z" class="bar"/><text x="600.9" y="215.6" text-anchor="middle" class="bar-value">573</text><path d="M 626.8 240 V 217.6 Q 626.8 214.6 629.8 214.6 H 637.6 Q 640.6 214.6 640.6 217.6 V 240 Z" class="bar"/><text x="633.7" y="210.6" text-anchor="middle" class="bar-value">712</text><path d="M 659.6 240 V 229.1 Q 659.6 226.1 662.6 226.1 H 670.3 Q 673.3 226.1 673.3 229.1 V 240 Z" class="bar"/><text x="666.5" y="222.1" text-anchor="middle" class="bar-value">390</text><path d="M 692.3 240 V 226.8 Q 692.3 223.8 695.3 223.8 H 703.1 Q 706.1 223.8 706.1 226.8 V 240 Z" class="bar"/><text x="699.2" y="219.8" text-anchor="middle" class="bar-value">455</text><path d="M 718.2 240 V 223.6 Q 718.2 220.6 721.2 220.6 H 729.0 Q 732.0 220.6 732.0 223.6 V 240 Z" class="bar bar-latest"/><text x="725.1" y="216.6" text-anchor="middle" class="bar-value bar-value-latest">544</text>
+  <path d="M 306.0 240 V 217.0 Q 306.0 214.0 309.0 214.0 H 316.8 Q 319.8 214.0 319.8 217.0 V 240 Z" class="bar"/><text x="312.9" y="210.0" text-anchor="middle" class="bar-value">730</text><path d="M 331.9 240 V 219.0 Q 331.9 216.0 334.9 216.0 H 342.7 Q 345.7 216.0 345.7 219.0 V 240 Z" class="bar"/><text x="338.8" y="212.0" text-anchor="middle" class="bar-value">674</text><path d="M 364.7 240 V 229.6 Q 364.7 226.6 367.7 226.6 H 375.4 Q 378.4 226.6 378.4 229.6 V 240 Z" class="bar"/><text x="371.5" y="222.6" text-anchor="middle" class="bar-value">377</text><path d="M 397.4 240 V 224.8 Q 397.4 221.8 400.4 221.8 H 408.2 Q 411.2 221.8 411.2 224.8 V 240 Z" class="bar"/><text x="404.3" y="217.8" text-anchor="middle" class="bar-value">512</text><path d="M 430.2 240 V 217.1 Q 430.2 214.1 433.2 214.1 H 441.0 Q 444.0 214.1 444.0 217.1 V 240 Z" class="bar"/><text x="437.1" y="210.1" text-anchor="middle" class="bar-value">726</text><path d="M 463.0 240 V 222.2 Q 463.0 219.2 466.0 219.2 H 473.7 Q 476.7 219.2 476.7 222.2 V 240 Z" class="bar"/><text x="469.8" y="215.2" text-anchor="middle" class="bar-value">583</text><path d="M 495.7 240 V 219.4 Q 495.7 216.4 498.7 216.4 H 506.5 Q 509.5 216.4 509.5 219.4 V 240 Z" class="bar"/><text x="502.6" y="212.4" text-anchor="middle" class="bar-value">664</text><path d="M 528.5 240 V 221.2 Q 528.5 218.2 531.5 218.2 H 539.3 Q 542.3 218.2 542.3 221.2 V 240 Z" class="bar"/><text x="535.4" y="214.2" text-anchor="middle" class="bar-value">612</text><path d="M 561.3 240 V 222.6 Q 561.3 219.6 564.3 219.6 H 572.0 Q 575.0 219.6 575.0 222.6 V 240 Z" class="bar"/><text x="568.2" y="215.6" text-anchor="middle" class="bar-value">573</text><path d="M 594.0 240 V 217.6 Q 594.0 214.6 597.0 214.6 H 604.8 Q 607.8 214.6 607.8 217.6 V 240 Z" class="bar"/><text x="600.9" y="210.6" text-anchor="middle" class="bar-value">712</text><path d="M 626.8 240 V 229.1 Q 626.8 226.1 629.8 226.1 H 637.6 Q 640.6 226.1 640.6 229.1 V 240 Z" class="bar"/><text x="633.7" y="222.1" text-anchor="middle" class="bar-value">390</text><path d="M 659.6 240 V 226.8 Q 659.6 223.8 662.6 223.8 H 670.3 Q 673.3 223.8 673.3 226.8 V 240 Z" class="bar"/><text x="666.5" y="219.8" text-anchor="middle" class="bar-value">455</text><path d="M 692.3 240 V 223.6 Q 692.3 220.6 695.3 220.6 H 703.1 Q 706.1 220.6 706.1 223.6 V 240 Z" class="bar"/><text x="699.2" y="216.6" text-anchor="middle" class="bar-value">544</text><path d="M 718.2 240 V 233.8 Q 718.2 230.8 721.2 230.8 H 729.0 Q 732.0 230.8 732.0 233.8 V 240 Z" class="bar bar-latest"/><text x="725.1" y="226.8" text-anchor="middle" class="bar-value bar-value-latest">257</text>
 
-  <text x="306.0" y="260" text-anchor="start" class="axis">12-05</text>
+  <text x="306.0" y="260" text-anchor="start" class="axis">12-06</text>
   
-  <text x="371.5" y="260" text-anchor="middle" class="axis">12-07</text>
+  <text x="371.5" y="260" text-anchor="middle" class="axis">12-08</text>
   
-  <text x="437.1" y="260" text-anchor="middle" class="axis">12-09</text>
+  <text x="437.1" y="260" text-anchor="middle" class="axis">12-10</text>
   
-  <text x="502.6" y="260" text-anchor="middle" class="axis">12-11</text>
+  <text x="502.6" y="260" text-anchor="middle" class="axis">12-12</text>
   
-  <text x="568.2" y="260" text-anchor="middle" class="axis">12-13</text>
+  <text x="568.2" y="260" text-anchor="middle" class="axis">12-14</text>
   
-  <text x="633.7" y="260" text-anchor="middle" class="axis">12-15</text>
+  <text x="633.7" y="260" text-anchor="middle" class="axis">12-16</text>
   
   
-  <text x="732.0" y="260" text-anchor="end" class="axis axis-latest">12-18</text>
-  <text x="732" y="282" text-anchor="end" class="footer">updated 2026-12-18 17:33 UTC+8</text>
+  <text x="732.0" y="260" text-anchor="end" class="axis axis-latest">12-19</text>
+  <text x="732" y="282" text-anchor="end" class="footer">updated 2026-12-19 00:25 UTC+8</text>
 </svg>
